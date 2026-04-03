@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Prodcon — Get in Touch for Enterprise IT Solutions</title>
+  <meta name="description" content="Contact Prodcon Tech Services for IT staffing, consulting, infrastructure management, or custom software development. Submit a query, book a consultation, or submit your CV.">
+  <link rel="icon" type="image/svg+xml" href="prodcon.svg">
+  <link href="css/vendor/bootstrap.min.css" rel="stylesheet">
+  <link href="css/vendor/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/vendor/aos.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-prodcon navbar-solid fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="prodcon.svg" alt="Prodcon Logo" width="30" height="38" loading="lazy"> Prodcon
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="industries.html">Industries</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-orange btn-sm" href="contact.html">Submit a Query <i class="bi bi-arrow-right"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container position-relative" style="z-index:2;">
+      <nav aria-label="breadcrumb" class="breadcrumb-custom" data-aos="fade-down">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Contact</li>
+        </ol>
+      </nav>
+      <h1 data-aos="fade-up">Get in Touch</h1>
+      <p data-aos="fade-up" data-aos-delay="100">Whether you need talent, technology, or a consultation — we're here to help.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Contact Form -->
+        <div class="col-lg-7" data-aos="fade-right">
+          <div class="contact-form">
+            <h3 class="mb-1">Submit a Query</h3>
+            <p class="text-muted mb-4">Fill out the form below and our team will get back to you within 24 hours.</p>
+            <form id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="firstName" class="form-label">First Name <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="firstName" placeholder="Your first name" required>
+                  <div class="invalid-feedback">Please enter your first name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="lastName" class="form-label">Last Name <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="lastName" placeholder="Your last name" required>
+                  <div class="invalid-feedback">Please enter your last name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email Address <span class="text-danger">*</span></label>
+                  <input type="email" class="form-control" id="email" placeholder="you@company.com" required>
+                  <div class="invalid-feedback">Please enter a valid email.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="phone" class="form-label">Phone Number</label>
+                  <input type="tel" class="form-control" id="phone" placeholder="+91 XXXXX XXXXX">
+                </div>
+                <div class="col-md-6">
+                  <label for="company" class="form-label">Company Name</label>
+                  <input type="text" class="form-control" id="company" placeholder="Your organization">
+                </div>
+                <div class="col-md-6">
+                  <label for="service" class="form-label">Service Interest <span class="text-danger">*</span></label>
+                  <select class="form-select" id="service" required>
+                    <option value="" selected disabled>Select a service</option>
+                    <option value="placements">Placements (IT &amp; Non-IT)</option>
+                    <option value="consulting">Consulting</option>
+                    <option value="infrastructure">Infrastructure Management</option>
+                    <option value="development">Software Development</option>
+                    <option value="cv">Submit CV / Job Inquiry</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a service.</div>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message <span class="text-danger">*</span></label>
+                  <textarea class="form-control" id="message" rows="5" placeholder="Tell us about your requirements..." required></textarea>
+                  <div class="invalid-feedback">Please enter your message.</div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-orange btn-lg w-100">
+                    <i class="bi bi-send me-2"></i>Send Message
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-lg-5" data-aos="fade-left">
+          <div class="contact-info-card mb-4">
+            <h3 class="mb-4">Contact Information</h3>
+            <div class="contact-info-item">
+              <div class="icon-circle"><i class="bi bi-telephone"></i></div>
+              <div class="info-text">
+                <strong>Phone</strong>
+                <span>+91 987 0000 109</span>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="icon-circle"><i class="bi bi-envelope"></i></div>
+              <div class="info-text">
+                <strong>Email</strong>
+                <span>info@prodcon.com</span>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="icon-circle"><i class="bi bi-geo-alt"></i></div>
+              <div class="info-text">
+                <strong>Head Office</strong>
+                <span>20/160 Anand Nagar, Vakola,<br>Santacruz E, Mumbai 400 055, India</span>
+              </div>
+            </div>
+            <div class="contact-info-item mb-0">
+              <div class="icon-circle"><i class="bi bi-clock"></i></div>
+              <div class="info-text">
+                <strong>Business Hours</strong>
+                <span>Monday – Saturday, 9:00 AM – 6:30 PM IST</span>
+              </div>
+            </div>
+
+            <hr style="border-color: rgba(255,255,255,0.1); margin: 1.5rem 0;">
+            <h5 style="color: var(--orange); font-size: 0.9rem;">Follow Us</h5>
+            <div class="d-flex gap-2 mt-2">
+              <a href="https://www.linkedin.com/company/prodcontechservicespvtltd/about/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="https://www.facebook.com/prodcontech" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            </div>
+          </div>
+
+          <!-- Quick Action Cards -->
+          <div class="row g-3">
+            <div class="col-6">
+              <div class="value-card" style="padding: 1.5rem;">
+                <div class="icon-circle" style="width:48px; height:48px; margin-bottom:0.75rem;">
+                  <i class="bi bi-file-earmark-text" style="font-size:1.2rem;"></i>
+                </div>
+                <h4 style="font-size:0.95rem;">Submit CV</h4>
+                <p class="mb-0" style="font-size:0.8rem;">Looking for your next role? Send us your resume.</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="value-card" style="padding: 1.5rem;">
+                <div class="icon-circle" style="width:48px; height:48px; margin-bottom:0.75rem;">
+                  <i class="bi bi-calendar-check" style="font-size:1.2rem;"></i>
+                </div>
+                <h4 style="font-size:0.95rem;">Consultation</h4>
+                <p class="mb-0" style="font-size:0.8rem;">Book a free strategy session with our experts.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP SECTION -->
+  <section class="bg-gray-50 py-0">
+    <div class="container-fluid p-0">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.2!2d72.84!3d19.08!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDA0JzQ4LjAiTiA3MsKwNTAnMjQuMCJF!5e0!3m2!1sen!2sin!4v1"
+        width="100%"
+        height="350"
+        style="border:0; filter: grayscale(0.3);"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Prodcon Office Location"
+      ></iframe>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand">Prodcon</div>
+          <p class="mb-1" style="font-size:0.8rem; color: rgba(255,255,255,0.4);">Tech Services Pvt. Ltd.</p>
+          <p class="mt-3 mb-4">Delivering specialized IT &amp; Non-IT recruitment and infrastructure services across India for over a quarter century.</p>
+          <div class="footer-contact-item"><i class="bi bi-telephone"></i><span>+91 987 0000 109</span></div>
+          <div class="footer-contact-item"><i class="bi bi-envelope"></i><span>info@prodcon.com</span></div>
+          <div class="footer-contact-item"><i class="bi bi-geo-alt"></i><span>20/160 Anand Nagar, Vakola, Santacruz E, Mumbai 400 055.</span></div>
+        </div>
+        <div class="col-6 col-lg-2"><h5>Services</h5><ul class="footer-links"><li><a href="services.html#placements">Placements</a></li><li><a href="services.html#consulting">Consulting</a></li><li><a href="services.html#infrastructure">Infrastructure</a></li><li><a href="services.html#development">Development</a></li></ul></div>
+        <div class="col-6 col-lg-2"><h5>Industries</h5><ul class="footer-links"><li><a href="industries.html">BFSI</a></li><li><a href="industries.html">Aviation</a></li><li><a href="industries.html">Pharmaceuticals</a></li><li><a href="industries.html">Media &amp; Ent.</a></li><li><a href="industries.html">Healthcare</a></li><li><a href="industries.html">R&amp;D</a></li></ul></div>
+        <div class="col-6 col-lg-2"><h5>Company</h5><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms</a></li></ul></div>
+        <div class="col-6 col-lg-2"><h5>Quick Actions</h5><ul class="footer-links"><li><a href="contact.html">Submit a Query</a></li><li><a href="contact.html">Book Consultation</a></li><li><a href="contact.html">Submit Your CV</a></li></ul></div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <p class="mb-0">&copy; 2026 Prodcon Tech Services Pvt. Ltd. All rights reserved.</p>
+        <div class="d-flex gap-2">
+          <a href="https://www.linkedin.com/company/prodcontechservicespvtltd/about/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.facebook.com/prodcontech" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="js/vendor/bootstrap.bundle.min.js"></script>
+  <script src="js/vendor/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
