@@ -92,28 +92,29 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  // --- Contact Form Validation ---
-  const contactForm = document.getElementById('contactForm');
-  if (contactForm) {
-    contactForm.addEventListener('submit', function (e) {
+  // --- Form Submission Handling (Generic success state) ---
+  function handleFormSubmit(formId, successText) {
+    const form = document.getElementById(formId);
+    if (!form) return;
+
+    form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (!contactForm.checkValidity()) {
+      if (!form.checkValidity()) {
         e.stopPropagation();
-        contactForm.classList.add('was-validated');
+        form.classList.add('was-validated');
         return;
       }
 
-      // Success state
-      const btn = contactForm.querySelector('button[type="submit"]');
+      const btn = form.querySelector('button[type="submit"]');
       const originalText = btn.innerHTML;
-      btn.innerHTML = '<i class="bi bi-check-circle me-2"></i>Message Sent!';
+      btn.innerHTML = `<i class="bi bi-check-circle me-2"></i>${successText}`;
       btn.disabled = true;
       btn.classList.remove('btn-orange');
       btn.classList.add('btn-success');
 
       setTimeout(function () {
-        contactForm.reset();
-        contactForm.classList.remove('was-validated');
+        form.reset();
+        form.classList.remove('was-validated');
         btn.innerHTML = originalText;
         btn.disabled = false;
         btn.classList.remove('btn-success');
@@ -121,6 +122,9 @@ document.addEventListener('DOMContentLoaded', function () {
       }, 3000);
     });
   }
+
+  handleFormSubmit('contactForm', 'Message Sent!');
+  handleFormSubmit('submitCvForm', 'CV Submitted!');
 
   // --- Close mobile nav on link click ---
   const navbarCollapse = document.querySelector('.navbar-collapse');
