@@ -13,6 +13,14 @@
 </head>
 <body>
 
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader-logo"><img src="prodcon.svg" alt=""></div>
+  </div>
+  <div class="scroll-progress" role="progressbar"></div>
+  <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+    <i class="bi bi-moon-stars"></i>
+  </button>
+
   <!-- NAVBAR -->
   <nav class="navbar navbar-expand-lg navbar-prodcon navbar-solid fixed-top">
     <div class="container">
@@ -26,8 +34,19 @@
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
           <li class="nav-item"><a class="nav-link" href="industries.html">Industries</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Resources</a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="blog.html"><i class="bi bi-newspaper me-2 text-orange"></i>Insights &amp; Blog</a></li>
+              <li><a class="dropdown-item" href="case-studies.html"><i class="bi bi-journal-text me-2 text-orange"></i>Case Studies</a></li>
+              <li><a class="dropdown-item" href="technologies.html"><i class="bi bi-cpu me-2 text-orange"></i>Technologies</a></li>
+              <li><a class="dropdown-item" href="process.html"><i class="bi bi-diagram-3 me-2 text-orange"></i>Our Process</a></li>
+              <li><a class="dropdown-item" href="team.html"><i class="bi bi-person-badge me-2 text-orange"></i>Leadership</a></li>
+              <li><a class="dropdown-item" href="faq.html"><i class="bi bi-question-circle me-2 text-orange"></i>FAQ</a></li>
+            </ul>
+          </li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-          <li class="nav-item ms-lg-3"><a class="btn btn-orange btn-sm" href="contact.html">Submit a Query <i class="bi bi-arrow-right"></i></a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-orange btn-sm btn-magnetic" href="contact.html">Submit a Query <i class="bi bi-arrow-right"></i></a></li>
         </ul>
       </div>
     </div>
@@ -210,6 +229,7 @@
             <li><a href="consulting.html">Consulting</a></li>
             <li><a href="infrastructure.html">Infrastructure</a></li>
             <li><a href="development.html">Development</a></li>
+            <li><a href="technologies.html">Technologies</a></li>
           </ul></div>
         <div class="col-6 col-lg-2"><h5>Industries</h5>
           <ul class="footer-links">
@@ -220,16 +240,22 @@
             <li><a href="healthcare.html">Healthcare</a></li>
             <li><a href="rd.html">R&amp;D</a></li>
           </ul></div>
+        <div class="col-6 col-lg-2"><h5>Resources</h5>
+          <ul class="footer-links">
+            <li><a href="blog.html">Insights</a></li>
+            <li><a href="case-studies.html">Case Studies</a></li>
+            <li><a href="process.html">Our Process</a></li>
+            <li><a href="team.html">Leadership</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul></div>
         <div class="col-6 col-lg-2"><h5>Company</h5>
           <ul class="footer-links">
             <li><a href="about.html">About Us</a></li>
-            <li><a href="case-studies.html">Case Studies</a></li>
             <li><a href="submit-cv.html">Careers</a></li>
             <li><a href="contact.html">Contact</a></li>
             <li><a href="privacy-policy.html">Privacy Policy</a></li>
             <li><a href="terms-of-service.html">Terms of Service</a></li>
           </ul></div>
-        <div class="col-6 col-lg-2"><h5>Quick Actions</h5><ul class="footer-links"><li><a href="contact.html">Submit a Query</a></li><li><a href="contact.html">Book Consultation</a></li><li><a href="submit-cv.html">Submit Your CV</a></li></ul></div>
       </div>
       <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
         <p class="mb-0">&copy; 2026 Prodcon Tech Services Pvt. Ltd. All rights reserved.</p>
@@ -241,6 +267,14 @@
     </div>
   </footer>
 
+  <div class="cookie-banner" role="dialog" aria-label="Cookie consent">
+    <i class="bi bi-shield-check"></i>
+    <p>We use cookies to improve your experience. By browsing, you agree to our <a href="privacy-policy.html">cookie policy</a>.</p>
+    <button class="btn btn-orange btn-sm" data-cookie-accept>Accept</button>
+    <button class="btn btn-outline-light btn-sm" data-cookie-accept>Dismiss</button>
+  </div>
+
+  <a href="submit-cv.html" class="floating-cv" aria-label="Submit Your CV"><i class="bi bi-file-earmark-text"></i><span>Submit Your CV</span></a>
   <button class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
 
   <script src="js/vendor/bootstrap.bundle.min.js"></script>

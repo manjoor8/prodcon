@@ -5,193 +5,355 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Submit Your CV — Careers at Prodcon</title>
   <meta name="description" content="Apply for exciting career opportunities at Prodcon. Submit your CV and join our team of IT professionals, consultants, and developers.">
+  <meta name="theme-color" content="#0A1A3A">
   <link rel="icon" type="image/svg+xml" href="prodcon.svg">
-  
-  <!-- Local Vendor CSS -->
   <link href="css/vendor/bootstrap.min.css" rel="stylesheet">
   <link href="css/vendor/bootstrap-icons.min.css" rel="stylesheet">
   <link href="css/vendor/aos.css" rel="stylesheet">
-  
-  <!-- Custom CSS -->
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
 
-  <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg navbar-dark navbar-prodcon navbar-solid sticky-top">
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader-logo"><img src="prodcon.svg" alt=""></div>
+  </div>
+  <div class="scroll-progress" role="progressbar"></div>
+  <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+    <i class="bi bi-moon-stars"></i>
+  </button>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-prodcon navbar-solid fixed-top">
     <div class="container">
       <a class="navbar-brand" href="index.html">
-        <img src="prodcon.svg" alt="Prodcon Logo">
+        <img src="prodcon.svg" alt="Prodcon Logo" width="30" height="38" loading="lazy">
+        Prodcon
       </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
           <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
           <li class="nav-item"><a class="nav-link" href="industries.html">Industries</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Resources</a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="blog.html"><i class="bi bi-newspaper me-2 text-orange"></i>Insights &amp; Blog</a></li>
+              <li><a class="dropdown-item" href="case-studies.html"><i class="bi bi-journal-text me-2 text-orange"></i>Case Studies</a></li>
+              <li><a class="dropdown-item" href="technologies.html"><i class="bi bi-cpu me-2 text-orange"></i>Technologies</a></li>
+              <li><a class="dropdown-item" href="process.html"><i class="bi bi-diagram-3 me-2 text-orange"></i>Our Process</a></li>
+              <li><a class="dropdown-item" href="team.html"><i class="bi bi-person-badge me-2 text-orange"></i>Leadership</a></li>
+              <li><a class="dropdown-item" href="faq.html"><i class="bi bi-question-circle me-2 text-orange"></i>FAQ</a></li>
+            </ul>
+          </li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-orange btn-sm btn-magnetic" href="contact.html">Submit a Query <i class="bi bi-arrow-right"></i></a>
+          </li>
         </ul>
       </div>
     </div>
   </nav>
 
-  <!-- Page Header -->
-  <header class="inner-page-header py-5 bg-navy text-white">
-    <div class="container text-center pt-5" data-aos="fade-down">
-      <h1 class="display-4 fw-bold mb-3">Join Our Team</h1>
-      <p class="lead opacity-75">Your journey towards a fulfilling career starts here.</p>
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="hero-grid"></div>
+    <div class="floating-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
     </div>
-  </header>
+    <div class="container position-relative" style="z-index:2;">
+      <nav aria-label="breadcrumb" class="breadcrumb-custom" data-aos="fade-down">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active">Careers</li>
+        </ol>
+      </nav>
+      <h1 data-aos="fade-up">Join Our <span class="gradient-text">Team</span></h1>
+      <p data-aos="fade-up" data-aos-delay="100">Work on complex enterprise problems alongside specialists with decades of experience. Your career evolution starts here.</p>
+    </div>
+  </section>
 
-  <!-- Career Info & Form Section -->
-  <section class="py-5">
-    <div class="container py-lg-5">
+  <!-- CAREER STATS -->
+  <section class="section-padding pb-4">
+    <div class="container">
+      <div class="row g-3" data-aos="fade-up">
+        <div class="col-6 col-md-3">
+          <div class="mini-stat">
+            <div class="num" data-target="180" data-suffix="+">0</div>
+            <div class="label">Team Members</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="mini-stat">
+            <div class="num" data-target="7" data-suffix=".5 yrs">0</div>
+            <div class="label">Avg. Tenure</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="mini-stat">
+            <div class="num" data-target="48" data-suffix="%">0</div>
+            <div class="label">Women in Leadership</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="mini-stat">
+            <div class="num" data-target="25" data-suffix="+">0</div>
+            <div class="label">Years of Heritage</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREER INFO + FORM -->
+  <section class="section-padding pt-0">
+    <div class="container">
       <div class="row g-5">
-        
-        <!-- Left: Why Join Us -->
+        <!-- Left: Why Join -->
         <div class="col-lg-5" data-aos="fade-right">
-          <h2 class="h3 fw-bold mb-4">Why Work at Prodcon?</h2>
-          <p class="text-muted mb-4">For over 25 years, Prodcon has been at the forefront of enterprise IT staffing and consulting. We value expertise, innovation, and long-term relationships.</p>
-          
-          <ul class="list-unstyled space-y-3 mb-5">
-            <li class="d-flex align-items-start">
+          <div class="section-badge">Why Prodcon</div>
+          <h2 class="mb-4">A career that compounds</h2>
+          <p class="text-muted mb-4" style="font-size: 1.05rem;">For over 25 years, Prodcon has worked at the intersection of enterprise technology and talent. We hire for curiosity, competence, and character — and we invest in growth relentlessly.</p>
+
+          <ul class="list-unstyled mb-4">
+            <li class="d-flex align-items-start mb-3">
               <i class="bi bi-check-circle-fill text-orange me-3 mt-1"></i>
-              <div>
-                <strong>Enterprise Projects:</strong> Work with global leaders in BFSI, Aviation, and Healthcare.
-              </div>
+              <div><strong class="text-navy">Enterprise Projects</strong><br><small class="text-muted">Work with global leaders across BFSI, Aviation, and Healthcare.</small></div>
             </li>
-            <li class="d-flex align-items-start">
+            <li class="d-flex align-items-start mb-3">
               <i class="bi bi-check-circle-fill text-orange me-3 mt-1"></i>
-              <div>
-                <strong>Expert Mentorship:</strong> Learn from industry veterans with decades of experience.
-              </div>
+              <div><strong class="text-navy">Expert Mentorship</strong><br><small class="text-muted">Learn directly from industry veterans with decades of experience.</small></div>
             </li>
-            <li class="d-flex align-items-start">
+            <li class="d-flex align-items-start mb-3">
               <i class="bi bi-check-circle-fill text-orange me-3 mt-1"></i>
-              <div>
-                <strong>Professional Growth:</strong> Opportunities to transition across diverse industry domains.
-              </div>
+              <div><strong class="text-navy">Professional Growth</strong><br><small class="text-muted">Dedicated learning budget, annual conferences, and cross-domain mobility.</small></div>
+            </li>
+            <li class="d-flex align-items-start mb-3">
+              <i class="bi bi-check-circle-fill text-orange me-3 mt-1"></i>
+              <div><strong class="text-navy">Long-term partnerships</strong><br><small class="text-muted">7.5-year average tenure — we build careers, not staffing gaps.</small></div>
             </li>
           </ul>
 
-          <div class="bg-light p-4 rounded shadow-sm border-start border-orange border-4">
-            <p class="mb-0 italic text-muted">"Joining Prodcon wasn't just a job change; it was a career evolution. The exposure to complex infrastructure projects is unparalleled."</p>
-            <div class="mt-3 small fw-bold">— Senior IT Consultant</div>
+          <div class="testimonial-card" style="padding: 1.75rem;">
+            <div class="quote-icon mb-2"><i class="bi bi-quote" style="font-size: 2rem; color: rgba(232,119,34,0.2);"></i></div>
+            <blockquote style="font-size: 1rem; font-style: italic;">"Joining Prodcon wasn't just a job change; it was a career evolution. The exposure to complex infrastructure projects is unparalleled."</blockquote>
+            <div class="d-flex align-items-center gap-3 mt-3">
+              <div class="testimonial-avatar" style="width:40px; height:40px; font-size:0.9rem;">K</div>
+              <div>
+                <strong class="d-block text-navy" style="font-size:0.9rem;">Karan V.</strong>
+                <small class="text-muted">Senior IT Consultant • 6 years at Prodcon</small>
+              </div>
+            </div>
           </div>
         </div>
 
-        <!-- Right: Submission Form -->
+        <!-- Right: Form -->
         <div class="col-lg-7" data-aos="fade-left">
-          <div class="card border-0 shadow-lg p-4 p-md-5">
-            <h3 class="fw-bold mb-4">Submit Your Application</h3>
+          <div class="contact-form">
+            <h3 class="fw-bold mb-1">Submit Your Application</h3>
+            <p class="text-muted mb-4">We'll review your application and reach out within 5 business days.</p>
             <form id="submitCvForm" class="needs-validation" novalidate>
               <div class="row g-3">
                 <div class="col-md-6">
-                  <label for="fullName" class="form-label">Full Name</label>
+                  <label for="fullName" class="form-label">Full Name <span class="text-danger">*</span></label>
                   <input type="text" class="form-control" id="fullName" required placeholder="John Doe">
+                  <div class="invalid-feedback">Please enter your full name.</div>
                 </div>
                 <div class="col-md-6">
-                  <label for="email" class="form-label">Email Address</label>
-                  <input type="email" class="form-control" id="email" required placeholder="john@example.com">
+                  <label for="email" class="form-label">Email Address <span class="text-danger">*</span></label>
+                  <input type="email" class="form-control" id="email" required placeholder="you@example.com">
+                  <div class="invalid-feedback">Please enter a valid email.</div>
                 </div>
                 <div class="col-md-6">
-                  <label for="phone" class="form-label">Phone Number</label>
+                  <label for="phone" class="form-label">Phone Number <span class="text-danger">*</span></label>
                   <input type="tel" class="form-control" id="phone" required placeholder="+91 98765 43210">
                 </div>
                 <div class="col-md-6">
-                  <label for="position" class="form-label">Position Applying For</label>
+                  <label for="position" class="form-label">Position Applying For <span class="text-danger">*</span></label>
                   <select class="form-select" id="position" required>
-                    <option value="" disabled selected>Choose a role...</option>
+                    <option value="" disabled selected>Choose a role…</option>
                     <option value="it-consultant">IT Consultant</option>
                     <option value="sys-admin">System Administrator</option>
                     <option value="developer">Software Developer</option>
+                    <option value="devops">DevOps / Cloud Engineer</option>
                     <option value="project-mgr">Project Manager</option>
-                    <option value="hr-recruit">HR & Recruitment</option>
+                    <option value="hr-recruit">HR &amp; Recruitment</option>
+                    <option value="data">Data Engineer / Analyst</option>
                     <option value="other">Other</option>
                   </select>
                 </div>
+                <div class="col-md-6">
+                  <label for="experience" class="form-label">Years of Experience</label>
+                  <select class="form-select" id="experience">
+                    <option value="" disabled selected>Select range…</option>
+                    <option>0 – 2 years</option>
+                    <option>3 – 5 years</option>
+                    <option>6 – 10 years</option>
+                    <option>11 – 15 years</option>
+                    <option>16+ years</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="location" class="form-label">Preferred Location</label>
+                  <select class="form-select" id="location">
+                    <option value="" disabled selected>Select city…</option>
+                    <option>Mumbai</option>
+                    <option>Bengaluru</option>
+                    <option>Delhi-NCR</option>
+                    <option>Hyderabad</option>
+                    <option>Pune</option>
+                    <option>Chennai</option>
+                    <option>Remote / Flexible</option>
+                  </select>
+                </div>
                 <div class="col-12">
-                  <label for="cvFile" class="form-label">Upload CV (PDF/DOCX)</label>
+                  <label for="cvFile" class="form-label">Upload CV (PDF/DOCX) <span class="text-danger">*</span></label>
                   <input type="file" class="form-control" id="cvFile" accept=".pdf,.doc,.docx" required>
                   <div class="form-text">Max file size: 5MB.</div>
                 </div>
                 <div class="col-12">
-                  <label for="message" class="form-label">Additional Message (Optional)</label>
-                  <textarea class="form-control" id="message" rows="4" placeholder="Tell us about your strengths..."></textarea>
+                  <label for="message" class="form-label">Cover Note (Optional)</label>
+                  <textarea class="form-control" id="message" rows="4" placeholder="Tell us about your strengths and what draws you to Prodcon…"></textarea>
                 </div>
                 <div class="col-12">
                   <div class="form-check mb-3">
-                    <input class="form-check-input" type="checkbox" value="" id="privacy" required>
+                    <input class="form-check-input" type="checkbox" id="privacy" required>
                     <label class="form-check-label small text-muted" for="privacy">
-                      I agree to let Prodcon store my data for recruitment purposes.
+                      I agree to let Prodcon store my data for recruitment purposes per the <a href="privacy-policy.html">privacy policy</a>.
                     </label>
                   </div>
                 </div>
                 <div class="col-12">
-                  <button type="submit" class="btn btn-orange btn-lg w-100 py-3 fw-bold">Submit CV Now</button>
+                  <button type="submit" class="btn btn-orange btn-lg w-100 py-3 fw-bold btn-magnetic">
+                    Submit Application <i class="bi bi-arrow-right ms-1"></i>
+                  </button>
                 </div>
               </div>
             </form>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="footer py-16 bg-navy text-white">
-    <div class="container px-6">
-      <div class="row gap-12 md:gap-8">
-        <div class="col-lg-4">
-          <img src="prodcon.svg" alt="Prodcon white logo" class="w-40 mb-6 bg-white p-2 rounded">
-          <p class="text-white/80 mb-8">Empowering enterprises with specialized workforce solutions and strategic IT consulting for over 25 years.</p>
-          <div class="flex gap-4">
-            <a href="https://www.linkedin.com/company/prodcon-tech-services" class="text-white/80 hover:text-[#E87722] transition-colors text-2xl" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i></a>
-            <a href="#" class="text-white/80 hover:text-[#E87722] transition-colors text-2xl"><i class="bi bi-twitter-x"></i></a>
-            <a href="#" class="text-white/80 hover:text-[#E87722] transition-colors text-2xl"><i class="bi bi-envelope-fill"></i></a>
+  <!-- PERKS -->
+  <section class="section-padding bg-gray-50">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <div class="section-badge">Benefits</div>
+        <h2 class="section-title">Life at Prodcon</h2>
+        <p class="section-subtitle">The practical stuff that makes a real difference — because flashy perks don't pay for a good life.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3" data-aos="fade-up">
+          <div class="value-card">
+            <div class="icon-circle"><i class="bi bi-heart-pulse"></i></div>
+            <h4>Health &amp; Wellness</h4>
+            <p class="mb-0">Comprehensive medical coverage for you and your family, mental health support, and annual wellness stipend.</p>
           </div>
         </div>
-        <div class="col-lg-2">
-          <h4 class="text-xl font-bold mb-6">Explore</h4>
-          <ul class="space-y-4">
-            <li><a href="about.html" class="text-white/80 hover:text-[#E87722] transition-colors">About Us</a></li>
-            <li><a href="services.html" class="text-white/80 hover:text-[#E87722] transition-colors">Services</a></li>
-            <li><a href="industries.html" class="text-white/80 hover:text-[#E87722] transition-colors">Industries</a></li>
-            <li><a href="contact.html" class="text-white/80 hover:text-[#E87722] transition-colors">Contact</a></li>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="value-card">
+            <div class="icon-circle"><i class="bi bi-mortarboard"></i></div>
+            <h4>Learning Budget</h4>
+            <p class="mb-0">Dedicated annual budget for courses, conferences, and certifications. Time off to attend. No strings attached.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="value-card">
+            <div class="icon-circle"><i class="bi bi-geo-alt"></i></div>
+            <h4>Hybrid-First</h4>
+            <p class="mb-0">Work where you do your best — home, office, or a mix. Quarterly all-hands in-person.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="value-card">
+            <div class="icon-circle"><i class="bi bi-piggy-bank"></i></div>
+            <h4>Fair Compensation</h4>
+            <p class="mb-0">Transparent pay bands, annual benchmarks, and profit-sharing for tenured team members. No games.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand">Prodcon</div>
+          <p class="mb-1" style="font-size:0.8rem; color: rgba(255,255,255,0.4);">Tech Services Pvt. Ltd.</p>
+          <p class="mt-3 mb-4">Delivering specialized IT &amp; Non-IT recruitment and infrastructure services across India for over a quarter century.</p>
+          <div class="footer-contact-item"><i class="bi bi-telephone"></i><span>+91 987 0000 109</span></div>
+          <div class="footer-contact-item"><i class="bi bi-envelope"></i><span>info@prodcon.com</span></div>
+          <div class="footer-contact-item"><i class="bi bi-geo-alt"></i><span>20/160 Anand Nagar, Vakola, Santacruz E, Mumbai 400 055.</span></div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Services</h5>
+          <ul class="footer-links">
+            <li><a href="placements.html">Placements</a></li>
+            <li><a href="consulting.html">Consulting</a></li>
+            <li><a href="infrastructure.html">Infrastructure</a></li>
+            <li><a href="development.html">Development</a></li>
+            <li><a href="technologies.html">Technologies</a></li>
           </ul>
         </div>
-        <div class="col-lg-3">
-          <h4 class="text-xl font-bold mb-6">Industries</h4>
-          <ul class="space-y-4">
-            <li><a href="industries.html#bfsi" class="text-white/80 hover:text-[#E87722] transition-colors">BFSI</a></li>
-            <li><a href="industries.html#aviation" class="text-white/80 hover:text-[#E87722] transition-colors">Aviation</a></li>
-            <li><a href="industries.html#healthcare" class="text-white/80 hover:text-[#E87722] transition-colors">Healthcare</a></li>
-            <li><a href="industries.html#pharma" class="text-white/80 hover:text-[#E87722] transition-colors">Pharmaceuticals</a></li>
+        <div class="col-6 col-lg-2">
+          <h5>Industries</h5>
+          <ul class="footer-links">
+            <li><a href="bfsi.html">BFSI</a></li>
+            <li><a href="aviation.html">Aviation</a></li>
+            <li><a href="pharmaceuticals.html">Pharmaceuticals</a></li>
+            <li><a href="media-entertainment.html">Media &amp; Entertainment</a></li>
+            <li><a href="healthcare.html">Healthcare</a></li>
+            <li><a href="rd.html">R&amp;D</a></li>
           </ul>
         </div>
-        <div class="col-lg-3">
-          <h4 class="text-xl font-bold mb-6">Contact Us</h4>
-          <ul class="space-y-4 text-white/80">
-            <li class="flex gap-3"><i class="bi bi-geo-alt-fill text-[#E87722]"></i> Mumbai & Bangalore, India</li>
-            <li class="flex gap-3"><i class="bi bi-telephone-fill text-[#E87722]"></i> +91 (22) 2826-6215</li>
-            <li class="flex gap-3"><i class="bi bi-envelope-fill text-[#E87722]"></i> contact@prodcon.com</li>
+        <div class="col-6 col-lg-2">
+          <h5>Resources</h5>
+          <ul class="footer-links">
+            <li><a href="blog.html">Insights</a></li>
+            <li><a href="case-studies.html">Case Studies</a></li>
+            <li><a href="process.html">Our Process</a></li>
+            <li><a href="team.html">Leadership</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Company</h5>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="submit-cv.html">Careers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
           </ul>
         </div>
       </div>
-      <div class="mt-16 pt-8 border-t border-white/20 text-center text-white/70">
-        <p>© 2024 Prodcon Tech Services. All rights reserved.</p>
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <p class="mb-0">&copy; 2026 Prodcon Tech Services Pvt. Ltd. All rights reserved.</p>
+        <div class="d-flex gap-2">
+          <a href="https://www.linkedin.com/company/prodcontechservicespvtltd/about/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.facebook.com/prodcontech" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <!-- Back to Top -->
+  <div class="cookie-banner" role="dialog" aria-label="Cookie consent">
+    <i class="bi bi-shield-check"></i>
+    <p>We use cookies to improve your experience. By browsing, you agree to our <a href="privacy-policy.html">cookie policy</a>.</p>
+    <button class="btn btn-orange btn-sm" data-cookie-accept>Accept</button>
+    <button class="btn btn-outline-light btn-sm" data-cookie-accept>Dismiss</button>
+  </div>
+
   <button class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
 
-  <!-- JS Vendor -->
   <script src="js/vendor/bootstrap.bundle.min.js"></script>
   <script src="js/vendor/aos.js"></script>
   <script src="js/main.js"></script>
